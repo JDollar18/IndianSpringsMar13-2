@@ -1,6 +1,6 @@
 ﻿# Indian Springs 3D GPR Project - 2026
 Contibutors - Jack Dollar, Kaitlyn Manalili, Anna Melega  
-Oversight by Dr. Jeffrey Schragge  
+Oversight by Dr. Jeffrey Shragge  
 Colorado School of Mines Department of Geophysics  
 
   Abstract:  
